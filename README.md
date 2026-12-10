@@ -2,6 +2,8 @@
 
 Weather forecast web app with API integration. Search a city and see the current weather, a 5-day forecast, advice on what to wear and whether to take an umbrella.
 
+demo-https://mls-77.github.io/Weather-app/
+
 ## Features
 - City search with current temperature, feels like, humidity and wind
 - 5-day forecast
@@ -38,4 +40,4 @@ Open `index.html` in a browser. The "My location" button needs HTTPS or localhos
 4. The site opens at `https://your-username.github.io/your-repository/`.
 
 ## Author
-Student Name, Group
+Melsbekov Umar 
