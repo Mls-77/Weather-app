@@ -3,6 +3,7 @@
 Weather forecast web app with API integration. Search a city and see the current weather, a 5-day forecast, advice on what to wear and whether to take an umbrella.
 
 demo-https://mls-77.github.io/Weather-app/
+presentetion-https://docs.google.com/presentation/d/1vhWfqSGbalBllPSVU6YiThBwdncnR2xO/edit?slide=id.p1#slide=id.p1
 
 ## Features
 - City search with current temperature, feels like, humidity and wind
