@@ -4,6 +4,7 @@ Weather forecast web app with API integration. Search a city and see the current
 
 demo-https://mls-77.github.io/Weather-app/
 presentetion-https://docs.google.com/presentation/d/1vhWfqSGbalBllPSVU6YiThBwdncnR2xO/edit?slide=id.p1#slide=id.p1
+figma-https://www.figma.com/design/4wq1NefkhiuKilIqGEAvZ6/Untitled?t=5xaA0eK2jEHOvrYd-0
 
 ## Features
 - City search with current temperature, feels like, humidity and wind
